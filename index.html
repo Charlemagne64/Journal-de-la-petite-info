@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link href="styles.css" rel="stylesheet">
+        <title>Le journal de la petite info</title>
+    </head>
+    
+    <body>
+        <header>
+            <div class="wrapper">
+                <h1 class="blue">Le journal de la petite info</h1>
+                <nav>
+                    <ul>
+                        <li class="yellow"><a href="#main-image">Accueil</a></li>
+                        <li class="yellow"><a href="#histoire">Notre histoire</a></li>
+                        <li class="yellow"><a href="#le_trimestriel">Le trimestriel</a></li>
+                        <li class="yellow"><a href="#hors-série">Nos hors-série</a></li>
+                        <li class="yellow"><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <section id="main-image">
+            <div class="wrapper">
+                <h2>Le journal de la petite info,<br><strong>Votre source d'information</strong></h2>
+                <a href="#histoire" class="button-1">Par ici</a>
+            </div>
+        </section>
+        <section id="histoire">
+            <div class="wrapper">
+                <br>
+                <a href="Les%20journaux/journal%20de%20f%C3%A9vrier.pdf" target="_blank" id="vieux-journal"><img src="Images/old_newspaperv2.jpg" alt="Vieux journal"><br>La première version</a>
+                <a href="#le_trimestriel" id="nouveau-journal"><img src="Images/new_newspaperv2.jpg" alt="journal neuf"><br>La seconde version</a>
+                <h3>Notre histoire</h3><br>
+                <p>Le journal de la petite info est un journal indépendant et très peu connu. Depuis sa création en janvier 2022 jusqu'à aujourd'hui, il y a eu beaucoup de changement. La première version du journal qui se nommait "l'info du bac" et était mansuel n'a durée seulement 3 mois. En plus, le premier numéro à disparu donc il n'en reste plus que deux. Après la chute de ce joural, il y a eu une longue pose. Le journal s'est remit à republier à partir de janvier 2024. Cette version est telle que vous la connaissez après quelques améliorations. Au début, le journal ne s'étendait pas plus loin que ma famille proche (mon frère, ma soeur et mes parents) puis j'ai eu l'idée de l'envoyer par mail à toute la famille du côté de mon père (mes oncles et tantes et mes grands parents) et mes autres grands parents. J'ai l'ai ensuite distribué dans la boîte au lettre des voisins que je connaissait bien. Le journal d'été 2026, je le distribuerait aussi à l'autre coté de ma famille. J'espère que ce journal s'étendera autant que possible pour permettre à tout le monde de savoir différentes chose d'un autre angle que celui des grandes boites comme Le Monde, Le Figaro, Le Sud-Ouest ou encore le Parisien.</p>
+            </div>  
+        </section>   
+        
+        <section id="le_trimestriel">
+            <div class="wrapper">
+                <br>
+                <h3>Le trimestriel</h3>
+                <br>
+                <div class="grille-journaux">
+                    <a href="Les%20journaux/Janv.2024.pdf" id="Janv.2024"><img src="Images/Journal_Janv_2024.jpg" alt="Miniature du journal "><br>Janv. 2024</a>
+                    <a href="Les%20journaux/Mars.2024.pdf" id="Mars.2024"><img src="Images/Journal_Mars_2024.jpg" alt="Miniature du journal "><br>Mars. 2024</a>
+                    <a href="Les%20journaux/Sept.2024.pdf" id="Sept.2024"><img src="Images/Journal_Sept_2024.jpg" alt="Miniature du journal "><br>Sept. 2024</a>
+                    <a href="Les%20journaux/Janv.2025.pdf" id="Janv.2025"><img src="Images/Journal_Janv_2025.jpg" alt="Miniature du journal "><br>Janv. 2025</a>
+                    <a href="Les%20journaux/Avril.2025.pdf" id="Avril.2025"><img src="Images/Journal_Avril_2025.jpg" alt="Miniature du journal "><br>Avril. 2025</a><br>
+                    <a href="Les%20journaux/Oct.2025.pdf" id="Oct.2025"><img src="Images/Journal_Oct_2025.jpg" alt="Miniature du journal "><br>Oct. 2025</a>
+                    <a href="Les%20journaux/Janv.2026.pdf" id="Janv.2026"><img src="Images/Journal_Janv_2026.jpg" alt="Miniature du journal "><br>Janv. 2026</a>
+                    <a href="Les%20journaux/Avril.2026.pdf" id="Avril.2026"><img src="Images/Journal_Avril_2026.jpg" alt="Miniature du journal "><br>Avril. 2026</a>
+                </div>
+                <h4>Et plein d'autres à venir...</h4>
+                <br>
+            </div>
+        </section>
+        
+        <section id="hors-série">
+            <div class="wrapper">
+                <br>
+                <h3>Nos hors-série</h3>
+                <br>
+                <h4>Les articles</h4>
+                <div class="grille-hors_série">
+                    <a href="Journaux/Article hors-série-1.pdf"><img src="Images/article or série-1.png" alt="Miniature de l'article"><br>Article du 01/11/24</a>
+                    <h5>Et plein d'autres à venir...</h5>
+                </div>
+                <h4>Les recettes</h4>
+                <br>
+                <div class="grille-hors_série">
+                    <a href="Journaux/Recette du gâteau de la St Valentin.pdf"><img src="Images/recette or série-1.png" alt="Miniature de la recette"><br>Gâteau de la St Valentin</a>
+                     <h5>Et plein d'autres à venir...</h5>
+                </div>
+                <h4>Poèmes et haikus</h4>
+                <br>
+                <div class="grille-hors_série">
+                  <h5>Et plein d'autres à venir...</h5>  
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <div class="wrapper">
+                <br>
+                <h3>Contactez-nous</h3>
+                <br>
+                <form id="contactForm" action="envoyer-mail.php" method="POST">
+                    <div class="corps-formulaire">
+                        <div class="gauche">
+                            <div class="groupe">
+                                <label>Votre nom et prénom</label>
+                                <input type="text" name="nom">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="groupe">
+                                <label>Votre adresse e-mail</label>
+                                <input type="text" name="email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="groupe">
+                                <label>Votre téléphone</label>
+                                <input type="text" name="telephone">
+                                <i class="fa-solid fa-mobile-button"></i>
+                            </div>
+                        </div>
+                        <div class="droite">
+                            <div class="groupe">
+                                <label>Message</label>
+                                <textarea name="message" ... placeholder="Envie particulière sur un prochain article pour en savoir plus..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pied-formulaire">
+                        <button>Envoyer le message</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        
+        <footer>
+            <div class="wrapper">
+                <h6>Revenir en haut de la page</h6>
+                    <h3>Le journal de la petite info</h3>
+                <p>&copy; 2026 Le journal de la petite info. Tous droits réservés.</p>
+            </div>
+        </footer>
+    </body>
+</html>
+
+
+<!--Vidéo pour les mail : https://www.ecosia.org/ai-chat/025f4228be96578b52f1dd9d9a3c145394a9c91cde3288a24a04b731d2c7bc7e?addon=opensearch-->

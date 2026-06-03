@@ -1,0 +1,351 @@
+/* GENERAL */
+
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.wrapper
+{
+    width: 1150px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+html
+{
+    scroll-behavior: smooth;
+}
+body
+{
+    font-family: Arial,sans-serif;
+    font-size: 15px;
+}
+h1,h2,h3,h4,h5,h6
+{
+    color: #1056b5;
+}
+h1
+{
+    font-family: Times New Roman, Times, serif;
+    font-size: 40px;
+}
+h2
+{
+    font-size: 55px;
+}
+h3
+{
+    font-size: 30px;
+    text-align: center;
+}
+a
+{
+    text-decoration: none;
+    color: #000
+}
+ul
+{
+    list-style: none;
+}
+.blue
+{
+    color: #1056b5;
+}
+.yellow
+{
+    color: #e0c110;
+}
+
+
+/* HEADER */
+
+header
+{
+    height: 120px;
+    background-color: #fff;
+}
+header h1
+{
+    float: left;
+    margin-top: 32px;
+}
+header nav
+{
+    float: right;
+    margin-top: 50px;
+}
+header nav ul li
+{
+    display: inline-block;
+    float: left;
+}
+header nav ul li a
+{
+    color: #e0c110;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+
+/* MAIN-IMAGE */
+
+#main-image
+{
+    background: url(Images/newspapers_main-image.jpg);
+    height: 580px;
+}
+#main-image h2
+{
+    padding: 150px 0 40px 0;
+    color: #1056b5;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: normal;
+    
+}
+.button-1
+{
+    margin: 0 auto;
+    width: 120px;
+    height: 50px;
+    display: block;
+    background-color: #1056b5;
+    line-height: 50px;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 4px;
+    transition: all 0.25s;
+}
+.button-1:hover
+{
+    background-color: #2c85ff;
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+
+/* Historique */
+
+#histoire
+{
+    height: 300px;
+}
+#histoire h3
+{
+    text-align: center;
+}
+#histoire div p
+{
+    text-align: center;
+    width: 800px;
+    margin: 0 auto;
+}
+#vieux-journal
+{
+    float: left;
+    position:relative;
+    top: 30px;
+}
+#nouveau-journal
+{
+    float: right;
+    position: relative;
+    top: 40px;
+}
+
+
+/* LE TRIMESTRIEL */
+
+#le_trimestriel
+{
+    text-align: center;
+    background-color: #f4f4f4;
+}
+.grille-journaux
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.grille-journaux a
+{
+    text-align: center;
+}
+.grille-journaux a img
+{
+    width: 190px;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+#le_trimestriel div h4
+{
+    font-size:25px;
+    margin-top: 30px;
+}
+
+
+/* HORS-SERIES */
+
+#hors-série
+{
+    background-color: #fbfbfb;
+}
+#hors-série div h4
+{
+    font-size: 19px;
+    margin-top: 30px;
+}
+.grille-hors_série
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: left;
+    margin-top: 20px;
+}
+.grille-hors_série a
+{
+    text-align: center;
+}
+.grille-hors_série a img
+{
+    width: 190px;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+#hors-série div .grille-hors_série h5
+{
+    margin: auto 200px;
+}
+
+
+/* CONTACT */
+
+#contact
+{
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+#contact .wrapper
+{
+    width: 600px;
+    margin: 0 auto;
+}
+#contact .wrapper
+{
+    width: 500px;
+}
+#contact div form
+{
+    font-weight: bold;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+.corps-formulaire
+{
+    display: flex;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+.groupe
+{
+    position: relative;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+#contact div form .corps-formulaire .gauche .groupe input
+{
+    margin-top: 5px;
+    padding: 10px 5px 10px 30px;
+    border: 1px solid #c9c9c9;
+    outline-color: #af74df;
+    border-radius: 3px;
+}
+.groupe i
+{
+    position: absolute;
+    left: 0;
+    top: 25px;
+    padding: 9px 8px;
+}
+#contact div form .corps-formulaire .droite
+{
+    margin-left: 40px;
+}
+#contact div form .corps-formulaire .droite .groupe
+{
+    height: 100%;
+}
+#contact div form .corps-formulaire .droite .groupe textarea
+{
+    margin-top: 5px;
+    padding: 10px;
+    background-color: #f8f8f8;
+    border: 1px solid #c9c9c9;
+    outline-color: #af74df;
+    border-radius: 3px;
+    resize: none;
+    height: 73%;
+}
+#contact div form .pied-formulaire button
+{
+    margin-top: 10px;
+    background-color: #1056b5;
+    color: #000;
+    font-size: 15px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+    transition: transform 0.25s;
+    position: relative;
+    left: 130px;
+}
+#contact div form .pied-formulaire button:hover
+{
+    transform: scale(1.05);
+}
+
+
+/* FOOTER */
+
+footer
+{
+    background-color: #07377b;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+footer h3
+{
+    font-size: 30px;
+    font-family: Times New Roman, Times, serif;
+    text-align: left;
+    color: #fff;
+    margin: 33px 12px 0 0;
+}
+footer p
+{
+    font-size: 14px;
+    margin-top: 10px;
+    color: #fff;
+    margin-left: 75px;
+}
+footer h6
+{
+    font-size: 13px;
+    margin-top: 10px;
+    color: #fff;
+    float: top;
+    margin-right: 15px;
+    float: right;
+}
